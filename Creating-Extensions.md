@@ -27,7 +27,7 @@ base.run()
 Some DistributedObjects can be generated pretty easily if they don't have a complex setup. Others may require manual defining of values before calling the next function (like ``generate()``).
 
 Often you will need to set the doId value (and sometimes other base variables) after initializing the class. Here's an example extension for generating a DO:
-```
+```python
 # Import the prereqs, and define our base
 from modtools.modbase import ModularStart
 from modtools.modbase.ModularBase import ModularBase
