@@ -1,7 +1,7 @@
 # Anatomy of a Basic Extension
 
 ```python
-# These three lines of code is *almost* everything required to create a new headless instance.
+# These three lines of code is *almost* everything required to create a custom extension.
 from modtools.modbase import ModularStart
 from modtools.modbase.ModularBase import ModularBase
 base = ModularBase(headless=False, wantHotkeys=False)
